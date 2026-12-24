@@ -547,7 +547,7 @@ export const QuickActionsModal: React.FC<QuickActionsModalProps> = ({
                   </a>
 
                   <a
-                    href="https://stadsbibliotek.goteborg.se"
+                    href="https://goteborg.se/bibliotek"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-3 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl flex items-center justify-between font-bold text-slate-800 transition"
